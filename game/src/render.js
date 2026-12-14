@@ -483,7 +483,7 @@ function drawPanel(ctx, state, view) {
     ctx.strokeStyle = '#ff7a5c'; ctx.lineWidth = 1.6;
     roundRect(ctx, x, y, PANEL_W - 32, 88, 10); ctx.stroke();
     text(ctx, `⚔ ${fc.attackerName} → ${fc.defenderName}`, x + 14, y + 17, 15.5, '#ffd9c8', 'left', 800);
-    text(ctx, `${fc.hit}% hit · ${fc.crit}% crit · ${fc.dmgLo}–${fc.dmgHi} damage${fc.lethal ? ' · LETHAL' : ''}`,
+    text(ctx, `${fc.hit}% hit · ${fc.crit}% crit · ${fc.dmgLo}–${fc.dmgHi} dmg · expected ${fc.expected.toFixed(1)}${fc.lethal ? ' · LETHAL' : ''}`,
       x + 14, y + 40, 15, '#fff', 'left', 800);
     const notes = fc.notes.length ? fc.notes.join(' · ') : 'clean shot, no modifiers';
     text(ctx, notes, x + 14, y + 61, 12, '#f0c8b8', 'left', 500);
